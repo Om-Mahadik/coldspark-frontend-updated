@@ -1,0 +1,60 @@
+.email-sequence {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: #fafafa;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.add-email-btn {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.add-email-btn:hover {
+  background-color: #0056b3;
+}
+
+.email-item {
+  padding: 8px;
+  margin-bottom: 5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.email-item:hover {
+  background-color: #f0f0f0;
+}
+
+.email-item.selected {
+  border-color: #007bff;
+  background-color: #e6f0ff;
+}
+
+.email-item strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.email-item p {
+  margin: 0 0 4px 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.email-item small {
+  font-size: 0.8rem;
+  color: #888;
+}

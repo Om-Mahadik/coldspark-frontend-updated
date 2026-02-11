@@ -1,0 +1,13 @@
+.subscription-container {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.subscription-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-size: 18px;
+  color: #374151;
+}

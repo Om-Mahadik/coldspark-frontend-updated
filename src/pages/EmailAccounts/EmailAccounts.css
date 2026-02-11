@@ -1,0 +1,118 @@
+.emailAccountsContainer {
+  width: 80%;
+  margin: 60px auto; /* spacing from top */
+  font-family: Arial, sans-serif;
+}
+
+/* Header with button aligned to the right */
+.header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 30px;
+}
+
+.connectBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  border: 1px solid #d3d3d3;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.connectBtn:hover {
+  background: #f5f5f5;
+  border-color: #aaa;
+}
+
+.connectIcon {
+  width: 16px;
+  height: 16px;
+}
+
+.tableHeader {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 2fr 40px;
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+/* Divider matches table width */
+.divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.accountsList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.accountRowWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.accountRow {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 2fr;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 18px; /* slightly taller rows */
+  border-radius: 8px;
+  font-size: 14px;
+  color: #000;
+  flex: 1;
+}
+
+.accountRow span {
+  overflow-wrap: anywhere;
+}
+
+.providerIcon {
+  width: 18px;
+  height: 18px;
+}
+
+.live {
+  color: green;
+  font-weight: bold;
+}
+
+.expired {
+  color: red;
+  font-weight: bold;
+}
+
+/* Delete button styling */
+.deleteIconContainer {
+  margin-left: 12px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: all 0.2s ease;
+  position: relative;
+  right: -10px; /* moves delete outside the row bg */
+}
+
+.deleteIconContainer:hover {
+  opacity: 1;
+}
+
+.deleteIconContainer:hover .deleteIcon {
+  filter: invert(18%) sepia(96%) saturate(7475%) hue-rotate(358deg) brightness(95%) contrast(119%);
+}
+
+.deleteIcon {
+  width: 18px;
+  height: 18px;
+}

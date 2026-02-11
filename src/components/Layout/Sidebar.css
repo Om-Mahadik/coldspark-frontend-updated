@@ -1,0 +1,68 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* settings at bottom */
+  padding-top: 25px;
+  background-color: #000000;
+  min-width: 210px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.sidebar-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem; /* reduced space between logo and links */
+}
+
+.sidebar-logo img {
+  width: 150px; /* adjust size of logo as needed */
+  height: auto;
+}
+
+.link-item {
+  display: flex;
+  align-items: center; /* vertical centering */
+  color: grey; /* normal link color */
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500; /* medium */
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  transition: color 0.2s, transform 0.2s ease; /* smooth hover move */
+}
+
+.link-item:hover {
+  color: white;
+  transform: translateX(5px); /* slight move to right */
+}
+
+.link-item.active {
+  color: white;
+}
+
+.link-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 0.75rem;
+  stroke: currentColor; /* makes stroke inherit text color */
+}
+
+.link-text {
+  flex: 1;
+}
+
+/* Prevent bottom settings link from moving on hover */
+.no-hover-move:hover {
+  transform: none;
+}
+
+/* Remove margin below last link (settings link) */
+.bottom-link .link-item {
+  margin-bottom: 0;
+}
+
+.top-links {
+  padding-left: 10px;
+}

@@ -1,0 +1,83 @@
+.leads-container {
+  padding: 40px;
+  background-color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.leads-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 30px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-add {
+  padding: 10px 24px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+  transition: background 0.2s;
+}
+
+.btn-csv {
+  padding: 10px 24px;
+  border-radius: 20px;
+  border: none;
+  background: #333;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.leads-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.leads-table th {
+  text-align: left;
+  padding: 15px;
+  color: #888;
+  font-weight: 500;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.leads-table td {
+  padding: 12px 15px;
+  font-size: 14px;
+  color: #444;
+}
+
+.leads-table tr:hover {
+  background-color: #fafafa;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 16px;
+  visibility: hidden; /* Hidden by default, matches typical UI behavior */
+}
+
+tr:hover .delete-btn {
+  visibility: visible;
+}
+
+.delete-cell {
+  width: 40px;
+  text-align: center;
+}

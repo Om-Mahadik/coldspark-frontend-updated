@@ -1,0 +1,111 @@
+/* Topbar container */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1.5rem;
+  height: 60px;
+  background-color: white; /* full white topbar */
+  color: #000;
+}
+
+/* Page title */
+.page-title {
+  font-size: 24px;
+  font-weight: 600; /* semibold */
+  text-transform: capitalize;
+}
+
+/* Right side container */
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Upgrade pill */
+.upgrade-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #e0d7ff; /* light purple */
+  height: 40px; /* unified height */
+  padding: 0 1rem; /* horizontal padding */
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.upgrade-pill:hover {
+  background-color: #d1c1ff; /* slightly darker purple on hover */
+}
+
+.pill-icon {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor; /* inherit text color */
+}
+
+.pill-text {
+  font-size: 16px;
+  font-weight: 400; /* regular */
+}
+
+/* Notification circle matching height */
+.notification-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px; /* match upgrade & profile pill */
+  width: 40px; /* optional if you want circular */
+  background-color: #f0f0f0; /* light grey */
+  border-radius: 50%; /* circle */
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.notification-circle:hover {
+  background-color: #e0e0e0;
+}
+
+.notification-icon {
+  width: 24px;
+  height: 24px;
+}
+
+/* Profile pill */
+.profile-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 40px; /* unified height */
+  padding: 0 1rem;
+  background-color: #f0f0f0; /* light grey */
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.profile-pill:hover {
+  background-color: #e0e0e0;
+}
+
+.username {
+  font-size: 16px;
+  font-weight: 400; /* regular */
+}
+
+.dropdown-arrow {
+  font-size: 12px;
+}
+
+/* Logout button for testing only */
+.logout-btn {
+  margin-left: 1rem;
+  background: red;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}

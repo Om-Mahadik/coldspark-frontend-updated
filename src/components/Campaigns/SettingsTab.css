@@ -1,0 +1,151 @@
+.settings-container {
+  padding: 40px;
+  max-width: 900px;
+  font-family: 'Inter', -apple-system, sans-serif;
+  background-color: #ffffff;
+}
+
+.settings-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 45px;
+}
+
+.settings-info h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  color: #1a1a1a;
+}
+
+.settings-info p {
+  font-size: 14px;
+  color: #999;
+  margin: 0;
+}
+
+/* Select Styling */
+.custom-select {
+  width: 280px;
+  padding: 14px 20px;
+  border-radius: 25px;
+  border: none;
+  background-color: #f1f1f1;
+  color: #888;
+  font-size: 14px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.select-wrapper {
+  position: relative;
+}
+
+.select-wrapper::after {
+  content: '▼';
+  font-size: 10px;
+  color: #666;
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* Number Input Styling */
+.number-input {
+  width: 60px;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  background-color: #f1f1f1;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Toggle Switch Styling */
+.toggle-switch {
+  display: flex;
+  background-color: #f1f1f1;
+  border-radius: 25px;
+  padding: 4px;
+  width: 160px;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  border-radius: 20px;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  color: #666;
+  transition: all 0.2s ease;
+}
+
+.toggle-btn.active-continue {
+  background-color: #333;
+  color: white;
+}
+
+.toggle-btn.active-stop {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+/* Delete Button Styling */
+.delete-campaign-btn {
+  background-color: #d67d7d;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.delete-campaign-btn:hover {
+  opacity: 0.9;
+}
+
+.icon-trash {
+  font-size: 16px;
+}
+
+
+
+
+.save-settings-btn {
+  background: black;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.save-settings-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.delete-campaign-btn {
+  background: #ff4d4d;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-campaign-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

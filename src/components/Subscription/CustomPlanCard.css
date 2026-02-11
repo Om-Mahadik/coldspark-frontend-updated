@@ -1,0 +1,149 @@
+/* Container */
+.custom-card-container {
+  width: 350px;
+  height: 550px;
+  aspect-ratio: 320 / 483;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Main card */
+.custom-card {
+  position: absolute;
+  inset: 0;
+  background-color: rgb(255, 255, 255);
+  border-radius: 35px;
+  border: 1px solid #cecece;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Gradient top section */
+.custom-card-header {
+  flex: 0 0 30%;
+  margin: 0.75rem 0.75rem 0;
+  border-radius: 1.875rem;
+  border: 1px solid #cecece;
+  background: linear-gradient(135deg, #FFE8A2, #DAFDFF);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+/* Badge */
+.custom-badge {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.8rem;
+  background-color: white;
+  border-radius: 2rem;
+  border: 1px solid #b2b2b2;
+  padding: 0.25rem 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  color: black;
+}
+
+/* Price / label section */
+.custom-price {
+  display: flex;
+  align-items: baseline;
+}
+
+.custom-price .price {
+  font-size: 32px;
+  font-weight: bold;
+  font-family: "Inter", sans-serif;
+  color: black;
+}
+
+/* Features section */
+.custom-features {
+  margin-top: 45px;
+  flex: 1;
+  padding: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tick-icon {
+  flex-shrink: 0;
+  width: 1em;
+  height: 0.75em;
+}
+
+.feature-text {
+  font-size: 0.875rem;
+  font-family: "Inter", sans-serif;
+  color: black;
+}
+
+/* Bottom section */
+.custom-card-bottom {
+  padding: 0.5rem 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* Bottom text */
+.bottom-text {
+  text-align: center;
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  color: black;
+}
+
+/* Upgrade / Contact button */
+.upgrade-btn {
+  width: 100%;
+  min-height: 46px;
+  background-color: #323232;
+  border-radius: 2rem;
+  border: none;
+  color: white;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.upgrade-btn:hover {
+  background-color: #141414;
+}
+
+/* Responsive fonts */
+@media (max-width: 400px) {
+  .custom-price .price {
+    font-size: 1.25rem;
+  }
+  .feature-text {
+    font-size: 0.75rem;
+  }
+  .bottom-text {
+    font-size: 0.75rem;
+  }
+  .upgrade-btn {
+    font-size: 0.75rem;
+    min-height: 40px;
+  }
+}

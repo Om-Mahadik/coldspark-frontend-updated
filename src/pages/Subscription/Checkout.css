@@ -1,0 +1,17 @@
+/* src/pages/Subscription/CheckoutPage.css */
+
+.checkout-container {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  min-height: 80vh;
+  background-color: #f9f9f9;
+}
+
+.checkout-left {
+  flex: 1;
+}
+
+.checkout-right {
+  flex: 1;
+}
